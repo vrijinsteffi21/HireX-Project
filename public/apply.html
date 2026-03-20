@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Apply — HireX</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">HireX</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">Home</a>
+      <a href="about.html" class="nav-btn">About</a>
+      <a href="contact.html" class="nav-btn">Contact</a>
+      <a href="login.html" class="nav-btn">Admin</a>
+      <a href="apply.html" class="nav-btn cta-btn active">Apply Now</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="apply-wrap">
+      <span class="page-tag">Join Our Network</span>
+      <h1 class="apply-title">Apply for Internship</h1>
+      <p class="apply-sub">Fill in your details and we'll walk you through every stage of the process.</p>
+
+      <!-- SUCCESS STATE -->
+      <div class="success-box" id="success-box">
+        <div class="success-check">✅</div>
+        <h3>Application Submitted!</h3>
+        <p>We've received your application and will be in touch soon.</p>
+        <button class="btn-outline" style="margin-top:1.5rem;" onclick="resetForm()">Apply Again</button>
+      </div>
+
+      <!-- FORM -->
+      <div id="apply-form-wrap">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input id="a-name" type="text" placeholder="Rahul Sharma" />
+          </div>
+          <div class="form-group">
+            <label>College / University *</label>
+            <input id="a-college" type="text" placeholder="IIT Madras" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Role Applying For *</label>
+            <input id="a-role" type="text" placeholder="Frontend Developer" />
+          </div>
+          <div class="form-group">
+            <label>Expected Stipend (₹/month) *</label>
+            <input id="a-salary" type="number" placeholder="15000" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input id="a-phone" type="text" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label>Email Address *</label>
+            <input id="a-email" type="email" placeholder="rahul@example.com" />
+          </div>
+        </div>
+        <p id="apply-err" class="error-msg"></p>
+        <button class="btn-primary" onclick="submitApp()" style="width:auto; padding:12px 36px;">Submit Application</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="apply.js"></script>
+</body>
+</html>

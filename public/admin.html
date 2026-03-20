@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Panel — HireX</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">HireX</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">Home</a>
+      <a href="admin.html" class="nav-btn active">Admin Panel</a>
+      <button class="nav-btn logout-nav-btn" onclick="doLogout()">Logout</button>
+    </div>
+  </nav>
+
+  <main>
+    <div class="admin-wrap">
+
+      <div class="admin-header">
+        <h2>Applications</h2>
+      </div>
+
+      <!-- STATS -->
+      <div class="admin-stats" id="admin-stats"></div>
+
+      <!-- FILTERS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="setFilter('All', this)">All</button>
+        <button class="filter-btn" onclick="setFilter('Applied', this)">Applied</button>
+        <button class="filter-btn" onclick="setFilter('HR Screening', this)">HR Screening</button>
+        <button class="filter-btn" onclick="setFilter('Technical Round', this)">Technical Round</button>
+        <button class="filter-btn" onclick="setFilter('Selected', this)">Selected</button>
+        <button class="filter-btn" onclick="setFilter('Rejected', this)">Rejected</button>
+      </div>
+
+      <!-- APPLICATIONS GRID -->
+      <div class="apps-grid" id="apps-grid"></div>
+
+    </div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — HireX</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">HireX</div>
+    <div class="nav-links">
+      <a href="index.html" class="nav-btn">Home</a>
+      <a href="about.html" class="nav-btn">About</a>
+      <a href="contact.html" class="nav-btn active">Contact</a>
+      <a href="login.html" class="nav-btn">Admin</a>
+      <a href="apply.html" class="nav-btn cta-btn">Apply Now</a>
+    </div>
+  </nav>
+
+  <main>
+    <div class="contact-wrap">
+      <span class="page-tag">Get In Touch</span>
+      <h1 class="contact-title">Contact Us</h1>
+      <p class="contact-sub">Have questions? We'd love to hear from you.</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div class="contact-icon">📧</div>
+          <h4>Email</h4>
+          <p>hirex@gmail.com</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h4>Phone</h4>
+          <p>+91 98765 43210</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <h4>Location</h4>
+          <p>Chennai, Tamil Nadu</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon">🕐</div>
+          <h4>Hours</h4>
+          <p>Mon–Fri, 9AM–6PM</p>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="section-title" style="font-size:1.2rem; margin-bottom:1.5rem;">Send a Message</div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="c-name" placeholder="Rahul Sharma" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="c-email" placeholder="rahul@example.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" id="c-subject" placeholder="How can we help?" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea id="c-msg" placeholder="Tell us more..."></textarea>
+        </div>
+        <button class="btn-primary" onclick="contactSubmit()" style="width:auto; padding:12px 32px;">Send Message</button>
+        <p id="contact-success" class="success-msg"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="contact.js"></script>
+</body>
+</html>
